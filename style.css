@@ -1,0 +1,7 @@
+:root {
+    --bs-primary: #6f42c1; /* purple override */
+}
+
+body {
+    background-color: #f8f9fa;
+}
